@@ -1,1 +1,1 @@
-https://github.com/codestates/MySurpin-client.wiki.git
+https://github.com/codestates/MySurpin-client.wiki
